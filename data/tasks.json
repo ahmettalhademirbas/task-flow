@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "API tasarla",
+    "description": "Endpointleri çiz",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Ahmet",
+    "createdAt": "2026-11-25T12:12:04.619Z",
+    "updatedAt": "2026-11-25T12:42:27.691Z"
+  },
+  {
+    "id": 3,
+    "title": "Deneme yap 2",
+    "description": "Test yaz 3",
+    "status": "in-progress",
+    "priority": "low",
+    "assignee": "Ayşe",
+    "createdAt": "2026-11-25T12:23:24.023Z",
+    "updatedAt": "2026-12-14T13:36:27.221Z"
+  },
+  {
+    "id": 4,
+    "title": "API tasarla",
+    "description": "Endpointleri çiz",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Ahmet",
+    "createdAt": "2026-12-14T13:27:55.329Z",
+    "updatedAt": "2026-12-14T13:27:55.329Z"
+  }
+]
